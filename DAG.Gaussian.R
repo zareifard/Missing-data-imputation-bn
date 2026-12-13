@@ -12,7 +12,7 @@ DAG <- function(XOB, simulate, burnin, Break,
   # ---------------------------------------------------------------------------
   # Data and missingness
   # ---------------------------------------------------------------------------
-
+  X.m<-as.vector(apply(XOB.ok,2,mean))    
   XOB <- as.data.frame(XOB)
   n <- nrow(XOB)
   K <- ncol(XOB)
@@ -76,8 +76,8 @@ DAG <- function(XOB, simulate, burnin, Break,
   D.beta <- S.beta <- M.beta <- c()
   D.Lv <- S.Lv <- M.Lv <- c()
   D.G <- D.P <- c()
-  S.XNA <- XNA <- NULL
-
+  S.XNA <- NULL
+  XNA <- vector("list", n)
   R1 <- 0
   sim <- 0
   start_time <- Sys.time()
