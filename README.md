@@ -1,4 +1,4 @@
-[README (2).md](https://github.com/user-attachments/files/36295135/README.2.md)
+[README.md](https://github.com/user-attachments/files/36295135/README.2.md)
 # Gaussian Directed Graphical Model
 
 This R implementation accompanies the manuscript **A Graphical Gibbs Sampling Approach for Joint Missing-Data Imputation and Bayesian Network Structure Learning: An Application to Breast Cancer Data**. The function `DAG()` fits the Gaussian version of the model to continuous data with missing values. It uses predictive mean matching (PMM) from `mice` for initialization, then uses a Gibbs sampler to update missing values, model parameters, and graph structure. The initial PMM imputations are also returned for comparison.
