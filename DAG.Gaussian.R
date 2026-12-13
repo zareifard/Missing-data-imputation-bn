@@ -55,7 +55,7 @@ DAG <- function(XOB, simulate, burnin, Break,
   # ---------------------------------------------------------------------------
   # Initial values and prior parameters
   # ---------------------------------------------------------------------------
-
+  X.m<-as.vector(apply(XOB.ok,2,mean))    
   beta <- X.m
   if (is.null(b.m)) b.m <- X.m
   if (!is.matrix(I.B)) I.B <- diag(rep(I.B, K))
