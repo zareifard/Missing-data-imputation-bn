@@ -12,7 +12,6 @@ DAG <- function(XOB, simulate, burnin, Break,
   # ---------------------------------------------------------------------------
   # Data and missingness
   # ---------------------------------------------------------------------------
-  X.m<-as.vector(apply(XOB.ok,2,mean))    
   XOB <- as.data.frame(XOB)
   n <- nrow(XOB)
   K <- ncol(XOB)
